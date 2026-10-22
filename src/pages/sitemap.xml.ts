@@ -12,6 +12,7 @@ const PAGES: [string, string][] = [
   ...ZONES.map((z): [string, string] => [`livraison/${z.slug}/`, '0.8']),
   ['devenir-livreur/', '0.7'],
   ['faq/', '0.7'],
+  ['connexion/', '0.5'],
   ['contact/', '0.7'],
   ['cgu/', '0.3'],
 ];
