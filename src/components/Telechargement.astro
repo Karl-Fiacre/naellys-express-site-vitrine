@@ -1,8 +1,8 @@
 ---
-// Téléchargement de l'application : boutons Google Play et App Store, « bientôt disponible »
-// jusqu'à la publication (remplacer les liens par ceux des fiches une fois publiées).
-const PLAY = '';
-const APP_STORE = '';
+// Téléchargement de l'application : fiches publiques Google Play et App Store (12/12/2026).
+// Lien vide : « Bientôt sur », non cliquable.
+const PLAY = 'https://play.google.com/store/apps/details?id=com.naellysexpress.app';
+const APP_STORE = 'https://apps.apple.com/ci/app/id6826040120';
 ---
 
 <section class="section telechargement">
@@ -13,11 +13,11 @@ const APP_STORE = '';
       <h2>Toute la livraison<br />dans votre poche.</h2>
       <p>Commandez, suivez votre coursier en direct, téléchargez vos tickets et vos factures. Une seule application, pour les clients comme pour les livreurs.</p>
       <div class="magasins">
-        <a class="magasin" href={PLAY || undefined} aria-disabled={PLAY ? undefined : 'true'}>
+        <a class="magasin" href={PLAY || undefined} target="_blank" rel="noopener" aria-disabled={PLAY ? undefined : 'true'}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1Zm10.8 10.8 2.6 2.6-11.2 6.4 8.6-9Zm3.6-3.6 3 1.7c.8.5.8 1.3 0 1.8l-3 1.7-2.8-2.6 2.8-2.6ZM5.8 2 17 8.4l-2.6 2.6-8.6-9Z"/></svg>
           <span><small>{PLAY ? 'Disponible sur' : 'Bientôt sur'}</small>Google Play</span>
         </a>
-        <a class="magasin" href={APP_STORE || undefined} aria-disabled={APP_STORE ? undefined : 'true'}>
+        <a class="magasin" href={APP_STORE || undefined} target="_blank" rel="noopener" aria-disabled={APP_STORE ? undefined : 'true'}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.8-1-2.8-4.3ZM13.9 5.3c.7-.8 1.2-2 1-3.2-1 .1-2.2.7-2.9 1.5-.7.7-1.3 1.9-1.1 3.1 1.1.1 2.3-.6 3-1.4Z"/></svg>
           <span><small>{APP_STORE ? 'Télécharger dans' : 'Bientôt sur'}</small>App Store</span>
         </a>
