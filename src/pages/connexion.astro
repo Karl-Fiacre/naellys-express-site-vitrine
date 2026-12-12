@@ -1,7 +1,7 @@
 ---
 // Connexion à l'application par code SMS (22/10/2026) : page publique demandée par Orange Côte
 // d'Ivoire pour valider le nom d'expéditeur des SMS OTP. Le client ne saisit pas son numéro sur
-// le site : il le fait dans l'application NAËLLYS EXPRESS, écran de connexion, puis reçoit un
+// le site : il le fait dans l'application Naëllys Express, écran de connexion, puis reçoit un
 // code à 6 chiffres par SMS. Les deux téléphones reproduisent ces écrans (mêmes textes que l'app).
 import Base from '../layouts/Base.astro';
 import EntetePage from '../components/EntetePage.astro';
@@ -11,24 +11,24 @@ import Telechargement from '../components/Telechargement.astro';
 
 <Base
   titre="Connexion à l’application"
-  titreSeo="Connexion à l’application NAËLLYS EXPRESS par code SMS"
+  titreSeo="Connexion à l’application Naëllys Express par code SMS"
   fil={[{ nom: 'Connexion à l’application', url: '/connexion/' }]}
-  description="Comment se connecter à l’application NAËLLYS EXPRESS : saisissez votre numéro de téléphone, recevez un code de connexion à 6 chiffres par SMS de NAELLYS, puis saisissez-le dans l’application."
+  description="Comment se connecter à l’application Naëllys Express : saisissez votre numéro de téléphone, recevez un code de connexion à 6 chiffres par SMS de NAELLYS, puis saisissez-le dans l’application."
 >
   <EntetePage
-    surtitre="Connexion à l’application NAËLLYS EXPRESS"
+    surtitre="Connexion à l’application Naëllys Express"
     titre="Votre numéro,<br /><span class='accent'>un code par SMS.</span>"
     chapeau="Pas de mot de passe à retenir : clients et livreurs se connectent à l’application avec leur numéro de téléphone. Un code de connexion à usage unique leur est envoyé par SMS par l’expéditeur NAELLYS."
   />
 
   <section class="section">
     <div class="conteneur deux-colonnes parcours">
-      <div class="telephones" aria-label="Écrans de connexion de l’application NAËLLYS EXPRESS">
+      <div class="telephones" aria-label="Écrans de connexion de l’application Naëllys Express">
         <figure class="telephone" data-reveal>
           <div class="ecran">
             <div class="haut">
               <span class="raie r1"></span><span class="raie r2"></span>
-              <strong>Bienvenue chez<br />NAËLLYS EXPRESS</strong>
+              <strong>Bienvenue chez<br />Naëllys Express</strong>
             </div>
             <div class="corps">
               <small class="discret">Livraison rapide et sécurisée à moto, à Abidjan</small>
@@ -72,7 +72,7 @@ import Telechargement from '../components/Telechargement.astro';
             <span class="icone-disque"><Icone nom="telephone" /></span>
             <div>
               <h3>Saisissez votre numéro</h3>
-              <p>Ouvrez l’application NAËLLYS EXPRESS, choisissez « SMS » et indiquez votre numéro de mobile ivoirien (01, 05 ou 07), puis touchez « Recevoir le code ».</p>
+              <p>Ouvrez l’application Naëllys Express, choisissez « SMS » et indiquez votre numéro de mobile ivoirien (01, 05 ou 07), puis touchez « Recevoir le code ».</p>
             </div>
           </li>
           <li data-reveal style="--delai:180ms">
@@ -100,10 +100,10 @@ import Telechargement from '../components/Telechargement.astro';
       <div>
         <p class="surtitre" data-reveal>Sécurité</p>
         <h2 data-reveal style="--delai:60ms">Votre code reste personnel.</h2>
-        <p class="chapeau" data-reveal style="--delai:120ms">NAËLLYS EXPRESS ne vous demandera jamais votre code de connexion, ni par téléphone, ni sur WhatsApp, ni par email.</p>
+        <p class="chapeau" data-reveal style="--delai:120ms">Naëllys Express ne vous demandera jamais votre code de connexion, ni par téléphone, ni sur WhatsApp, ni par email.</p>
       </div>
       <ul class="atouts" data-reveal="droite" style="color:#fff">
-        <li>Ne communiquez votre code à personne, pas même à un livreur ou à l’équipe NAËLLYS EXPRESS</li>
+        <li>Ne communiquez votre code à personne, pas même à un livreur ou à l’équipe Naëllys Express</li>
         <li>Le code ne sert qu’une fois et expire au bout de quelques minutes</li>
         <li>Le code de connexion est différent du code de livraison, que vous donnez au coursier à la remise du colis</li>
         <li>Un SMS de connexion que vous n’avez pas demandé ? Ignorez-le et prévenez-nous</li>

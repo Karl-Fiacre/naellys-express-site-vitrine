@@ -1,17 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
 import EntetePage from '../components/EntetePage.astro';
-import { COMMUNES, OFFRES_ENTREPRISES, OFFRES_PARTICULIERS } from '../data/site';
+import { COMMUNES, OFFRES_ENTREPRISES, PRIX_PARTICULIERS } from '../data/site';
 const fcfa = (n: number) => `${n.toLocaleString('fr-FR').replace(/ /g, ' ')} FCFA`;
 ---
 
-<Base titre="Tarifs" titreSeo="Tarifs de livraison à Abidjan : prix par commune — NAËLLYS EXPRESS" fil={[{ nom: 'Tarifs', url: '/tarifs/' }]} description="Tarifs NAËLLYS EXPRESS : 2 000 FCFA la course avec l'offre B2C, tarif par commune de 1 500 à 2 500 FCFA, formules entreprise Standard et Premium avec facture FNE.">
+<Base titre="Tarifs" titreSeo="Tarifs de livraison à Abidjan : prix par commune — Naëllys Express" fil={[{ nom: 'Tarifs', url: '/tarifs/' }]} description="Tarifs Naëllys Express : prix par commune de 1 500 à 2 500 FCFA, affiché avant de commander, formules entreprise Standard et Premium avec facture FNE.">
   <EntetePage surtitre="Tarifs de livraison à Abidjan" titre="Des prix clairs,<br /><span class='accent'>affichés avant de commander.</span>" chapeau="Le prix de chaque course s’affiche dans l’application avant votre confirmation. Pas de frais cachés." />
 
   <section class="section">
     <div class="conteneur">
       <div class="grille quatre remontee resume">
-        {[...OFFRES_PARTICULIERS.map((o) => ({ nom: o.nom, prix: `${o.prix} F`, detail: o.unite.replace('FCFA ', ''), public: 'Particuliers' })),
+        {[...PRIX_PARTICULIERS.map((o) => ({ nom: o.nom, prix: `${o.prix} F`, detail: o.unite.replace('FCFA ', ''), public: 'Particuliers' })),
           ...OFFRES_ENTREPRISES.map((o) => ({ nom: o.nom, prix: o.prix, detail: o.unite, public: 'Entreprises' }))].map((o, i) => (
           <div class="carte" data-reveal data-incliner style={`--delai:${i * 90}ms`}>
             <small>{o.public}</small>
@@ -27,10 +27,10 @@ const fcfa = (n: number) => `${n.toLocaleString('fr-FR').replace(/ /g, ' ')} F
   <section class="section" style="padding-top:0">
     <div class="conteneur deux-colonnes" style="align-items:start">
       <div>
-        <p class="surtitre" data-reveal>Sans offre</p>
+        <p class="surtitre" data-reveal>Particuliers</p>
         <h2 data-reveal style="--delai:60ms">Le tarif selon la commune de livraison.</h2>
-        <p class="chapeau" data-reveal style="--delai:120ms">Sans offre choisie, la course est facturée selon la commune où le colis est livré. Avec l’offre B2C, c’est 2 000 FCFA partout.</p>
-        <p class="chapeau" data-reveal style="--delai:180ms">Livraison le soir même après 17 h : une majoration express peut s’appliquer, indiquée avant la confirmation.</p>
+        <p class="chapeau" data-reveal style="--delai:120ms">La course est facturée selon la commune où le colis est livré, sans abonnement. Certains trajets entre communes peuvent avoir leur propre prix.</p>
+        <p class="chapeau" data-reveal style="--delai:180ms">Au-delà de 5 km entre la collecte et la livraison, un supplément de 500 FCFA par tranche de 5 km peut s’ajouter quand les deux lieux sont dans la même zone. Une majoration peut aussi s’appliquer en express ou le soir. Tout est compris dans le prix affiché avant votre confirmation.</p>
       </div>
       <div data-reveal="droite">
         <table class="tableau">

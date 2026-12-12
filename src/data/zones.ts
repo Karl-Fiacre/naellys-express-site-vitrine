@@ -3,7 +3,7 @@
 // propre texte : Google pénalise les pages identiques où seul le nom change. Tarifs : ceux de
 // COMMUNES (même source que coverage_zones) — à tenir à jour ensemble.
 // Seules les communes réellement desservies ont une page : aucune page pour une ville où
-// NAËLLYS EXPRESS ne livre pas (ce serait trompeur, et sanctionné par les moteurs de recherche).
+// Naëllys Express ne livre pas (ce serait trompeur, et sanctionné par les moteurs de recherche).
 import { COMMUNES } from './site';
 
 export type Zone = {
@@ -81,13 +81,13 @@ const DETAILS: Record<string, Omit<Zone, 'nom' | 'tarif'>> = {
     slug: 'yopougon',
     a: 'à Yopougon',
     quartiers: ['Sable', 'Niangon', 'Selmer', 'Siporex', 'Toits Rouges', 'Maroc'],
-    texte: 'Yopougon est notre commune d’origine : le siège de NAËLLYS EXPRESS est à Yopougon Sable. C’est aussi la commune où la livraison est la moins chère, au tarif de zone.',
+    texte: 'Yopougon est notre commune d’origine : le siège de Naëllys Express est à Yopougon Sable. C’est aussi la commune où la livraison est la moins chère, au tarif de zone.',
   },
 };
 
 export const ZONES: Zone[] = COMMUNES.map((c) => ({ nom: c.nom, tarif: c.tarif, ...DETAILS[c.nom] }));
 
-/** Communes et villes proches où NAËLLYS EXPRESS ne livre pas encore. */
+/** Communes et villes proches où Naëllys Express ne livre pas encore. */
 export const ZONES_NON_DESSERVIES = ['Anyama', 'Songon', 'Grand-Bassam', 'Bonoua', 'Dabou', 'Jacqueville', 'Alépé'];
 
 export function tarifTexte(tarif: number): string {

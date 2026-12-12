@@ -15,13 +15,13 @@ export const CONDITIONS: Record<TypeFormulaire, { titre: string; points: string[
     points: [
       'Vos coordonnées servent uniquement à vous répondre ; elles ne sont jamais vendues ni utilisées pour de la publicité.',
       'Notre équipe vous rappelle au numéro indiqué, ou vous écrit si vous avez donné un email.',
-      'Les commandes se passent dans l’application NAËLLYS EXPRESS, selon ses conditions générales d’utilisation.',
+      'Les commandes se passent dans l’application Naëllys Express, selon ses conditions générales d’utilisation.',
     ],
   },
   partenariat: {
     titre: 'Conditions du partenariat',
     points: [
-      'Chaque livraison vous est facturée au tarif négocié avec NAËLLYS EXPRESS, quelle que soit la commune desservie, sans plafond mensuel.',
+      'Chaque livraison vous est facturée au tarif négocié avec Naëllys Express, quelle que soit la commune desservie, sans plafond mensuel.',
       'Si une part vous est accordée, elle est calculée sur le prix de chaque livraison effectivement faite (les commandes annulées n’y donnent pas droit).',
       'Cette part vous est versée sur votre compte Wave le jour même pour toute commande passée avant 12 h et livrée ce jour-là ; sinon le lendemain de la livraison.',
       'Le partenariat est formalisé par un contrat à approuver dans l’application, d’une durée d’un an renouvelable.',
@@ -43,7 +43,9 @@ export const CONDITIONS: Record<TypeFormulaire, { titre: string; points: string[
     points: [
       'Être majeur, avoir un smartphone et un permis de conduire valide ; votre identité et vos documents sont vérifiés avant la première course.',
       'Indépendant : votre propre moto, avec sa carte de vignette et son assurance, et un compte Wave.',
-      'Indépendant : vous encaissez le prix des livraisons payées à la remise et reversez la commission NAËLLYS EXPRESS (300 ou 500 FCFA selon le prix de la course) le jour même, avant minuit. Un retard vous écarte des courses attribuées la nuit jusqu’au règlement.',
+      'Indépendant : vous encaissez le prix des livraisons payées à la remise et Naëllys Express prend une commission de 300 ou 500 FCFA selon le prix de la course.',
+      'Indépendant : 2 mois d’essai gratuits, sans crédit à acheter, à partir de la validation de votre identité. Pendant l’essai, vous reversez la commission le jour même, avant minuit ; un retard vous écarte des courses attribuées la nuit jusqu’au règlement.',
+      'Après l’essai : vous rechargez des crédits, qui servent de gage à la place d’un dépôt. La commission y est prise après chaque livraison ; sous le minimum affiché dans l’application, vous ne recevez plus de nouvelle course jusqu’à la recharge. Les crédits non utilisés sont remboursés en fin de contrat.',
       'De 17 h 30 à 9 h 30, les courses sont attribuées automatiquement aux coursiers disponibles : salariés d’abord, puis indépendants bien notés et à jour de leurs reversements.',
       'Une livraison non faite doit être expliquée dans l’application ; elle est reportée au lendemain en priorité.',
       'Pendant vos courses, votre position est visible en direct par le client concerné et par l’équipe.',
@@ -57,13 +59,13 @@ export const CGU: { titre: string; paragraphes?: string[]; points?: string[] }[]
   {
     titre: '',
     paragraphes: [
-      `Les présentes conditions générales d’utilisation (« CGU ») régissent l’utilisation de l’application NAËLLYS EXPRESS et du service de livraison à moto proposé par ${SOCIETE.nom} (« NAËLLYS EXPRESS ») dans le District d’Abidjan. En créant un compte ou en utilisant l’application, vous acceptez les présentes CGU.`,
+      `Les présentes conditions générales d’utilisation (« CGU ») régissent l’utilisation de l’application Naëllys Express et du service de livraison à moto proposé par ${SOCIETE.nom} (« Naëllys Express ») dans le District d’Abidjan. En créant un compte ou en utilisant l’application, vous acceptez les présentes CGU.`,
     ],
   },
   {
     titre: '1. Le service',
     paragraphes: [
-      'NAËLLYS EXPRESS met en relation ses clients avec ses coursiers pour la collecte et la livraison de colis à moto dans les communes desservies affichées dans l’application. L’application permet de commander une livraison, d’en suivre l’avancement, de la noter, de faire une réclamation et, pour les coursiers, de réaliser les courses qui leur sont assignées par l’équipe.',
+      'Naëllys Express met en relation ses clients avec ses coursiers pour la collecte et la livraison de colis à moto dans les communes desservies affichées dans l’application. L’application permet de commander une livraison, d’en suivre l’avancement, de la noter, de faire une réclamation et, pour les coursiers, de réaliser les courses qui leur sont assignées par l’équipe.',
     ],
   },
   {
@@ -131,13 +133,13 @@ export const CGU: { titre: string; paragraphes?: string[]; points?: string[] }[]
   {
     titre: '10. Responsabilité',
     paragraphes: [
-      'NAËLLYS EXPRESS met en œuvre les moyens nécessaires pour collecter et livrer les colis dans le créneau choisi. Sa responsabilité est limitée à la valeur justifiée du colis perdu ou endommagé entre la collecte et la remise, sauf force majeure, emballage insuffisant, fausse déclaration ou colis interdit. L’application peut être momentanément indisponible pour maintenance ou en cas de panne du réseau.',
+      'Naëllys Express met en œuvre les moyens nécessaires pour collecter et livrer les colis dans le créneau choisi. Sa responsabilité est limitée à la valeur justifiée du colis perdu ou endommagé entre la collecte et la remise, sauf force majeure, emballage insuffisant, fausse déclaration ou colis interdit. L’application peut être momentanément indisponible pour maintenance ou en cas de panne du réseau.',
     ],
   },
   {
     titre: '11. Notifications',
     paragraphes: [
-      'NAËLLYS EXPRESS vous envoie des notifications et des SMS liés à vos commandes et à votre compte. Les offres promotionnelles ne vous sont envoyées que si vous les avez acceptées, et vous pouvez retirer cet accord à tout moment depuis votre profil.',
+      'Naëllys Express vous envoie des notifications et des SMS liés à vos commandes et à votre compte. Les offres promotionnelles ne vous sont envoyées que si vous les avez acceptées, et vous pouvez retirer cet accord à tout moment depuis votre profil.',
     ],
   },
   {
@@ -149,13 +151,13 @@ export const CGU: { titre: string; paragraphes?: string[]; points?: string[] }[]
   {
     titre: '13. Propriété intellectuelle',
     paragraphes: [
-      'La marque, le logo, l’application et leurs contenus appartiennent à NAËLLYS EXPRESS. Toute reproduction sans autorisation est interdite.',
+      'La marque, le logo, l’application et leurs contenus appartiennent à Naëllys Express. Toute reproduction sans autorisation est interdite.',
     ],
   },
   {
     titre: '14. Modification des CGU',
     paragraphes: [
-      'NAËLLYS EXPRESS peut modifier les présentes CGU. La nouvelle version est publiée dans l’application avec sa date ; en continuant à utiliser le service, vous l’acceptez.',
+      'Naëllys Express peut modifier les présentes CGU. La nouvelle version est publiée dans l’application avec sa date ; en continuant à utiliser le service, vous l’acceptez.',
     ],
   },
   {

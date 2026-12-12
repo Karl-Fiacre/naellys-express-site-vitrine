@@ -1,11 +1,11 @@
-// Contenu de référence du site vitrine NAËLLYS EXPRESS : mentions de la société, offres,
+// Contenu de référence du site vitrine Naëllys Express : mentions de la société, offres,
 // communes desservies, FAQ. Mêmes valeurs que l'application et le back-office
 // (dépôt naellys-express : offres, coverage_zones, parametres_societe) — à tenir à jour ensemble.
 
 // Mentions de la société (forme, capital, RCCM, CC, dirigeant) : jamais affichées sur le site,
-// à la demande de NAËLLYS EXPRESS (17/10/2026). Gardées ici pour mémoire seulement.
+// à la demande de Naëllys Express (17/10/2026). Gardées ici pour mémoire seulement.
 export const SOCIETE = {
-  nom: 'NAËLLYS EXPRESS',
+  nom: 'Naëllys Express',
   forme: 'SARL',
   capital: '5 000 000 FCFA',
   rccm: 'CI-ABJ-03-2026-B12-05723',
@@ -55,21 +55,24 @@ export const COMMUNES = [
   { nom: 'Bingerville', tarif: 2500 },
 ];
 
-export const OFFRES_PARTICULIERS = [
+// Particuliers (12/12/2026) : plus d'offre B2C ni Découverte. Prix de la commune de livraison ;
+// le Super Admin peut fixer un prix entre groupes de communes (lots), et un supplément de distance
+// s'ajoute au-delà de 5 km dans un même lot. Réglages : back-office, page Tarifs.
+export const PRIX_PARTICULIERS = [
   {
-    nom: 'B2C',
-    prix: '2 000',
-    unite: 'FCFA la course',
-    resume: 'Le même prix dans toutes les communes desservies.',
-    atouts: ['Sans engagement', 'Suivi en direct', 'Code de remise sécurisé'],
+    nom: 'Prix de la commune',
+    prix: '1 500',
+    unite: 'FCFA la course, au départ',
+    resume: 'De 1 500 à 2 500 FCFA selon la commune de livraison. Certains trajets entre communes peuvent avoir leur propre prix.',
+    atouts: ['Sans abonnement ni engagement', 'Prix affiché avant de confirmer', 'Ticket PDF de chaque commande'],
     vedette: true,
   },
   {
-    nom: 'Découverte',
-    prix: '2 500',
-    unite: 'FCFA la course',
-    resume: 'Pour découvrir le service, sans abonnement.',
-    atouts: ['Sans engagement', 'Toutes communes desservies', 'Ticket PDF de chaque commande'],
+    nom: 'Longues distances',
+    prix: '+ 500',
+    unite: 'FCFA par tranche de 5 km',
+    resume: 'Au-delà de 5 km entre la collecte et la livraison, un supplément peut s’ajouter quand les deux lieux sont dans la même zone.',
+    atouts: ['Distance calculée entre vos deux points', 'Compris dans le prix affiché', 'Rien à payer en plus à la remise'],
     vedette: false,
   },
 ];
@@ -133,7 +136,8 @@ export const FAQ = [
   {
     theme: 'Paiement et offres',
     questions: [
-      { q: 'Combien coûte une livraison ?', r: 'Avec l’offre B2C, 2 000 FCFA la course dans toutes les communes desservies. Sans offre, le tarif dépend de la commune de livraison (de 1 500 à 2 500 FCFA).' },
+      { q: 'Combien coûte une livraison ?', r: 'Le prix dépend de la commune de livraison, de 1 500 à 2 500 FCFA. Certains trajets entre communes peuvent avoir leur propre prix, et un supplément de 500 FCFA par tranche de 5 km peut s’ajouter au-delà de 5 km. Le prix total s’affiche toujours dans l’application avant votre confirmation.' },
+      { q: 'Pourquoi placer les deux points sur la carte ?', r: 'Pour guider le coursier au bon endroit et calculer la distance, donc le prix exact, avant que vous confirmiez.' },
       { q: 'Comment payer ?', r: 'Une livraison à la course se règle au coursier au moment de la remise, au prix affiché dans l’application. Les abonnements entreprise et les partenaires sont facturés selon leur contrat.' },
       { q: 'Peut-on commander le soir ou le dimanche ?', r: 'Oui. De 17 h 30 à 9 h 30, dimanche compris, votre commande est attribuée automatiquement à un coursier disponible.' },
       { q: 'Les entreprises reçoivent-elles une facture ?', r: 'Oui : une facture normalisée électronique (FNE) dès la première livraison du mois avec la formule Premium, et à partir de 10 livraisons dans le mois avec la formule Standard.' },
@@ -143,8 +147,8 @@ export const FAQ = [
     theme: 'Partenaires et livreurs',
     questions: [
       { q: 'Comment devenir partenaire ?', r: 'Remplissez le formulaire de la page Partenaires : notre équipe vous contacte pour convenir d’un tarif par livraison, sans plafond mensuel, et de vos conditions.' },
-      { q: 'Comment devenir livreur NAËLLYS EXPRESS ?', r: 'Envoyez votre candidature depuis la page Devenir livreur. Il faut être majeur, avoir un permis de conduire valide et, pour un indépendant, sa propre moto avec ses papiers en règle.' },
-      { q: 'Comment sont payés les livreurs indépendants ?', r: 'Ils encaissent eux-mêmes le prix des livraisons payées à la remise et reversent le jour même, avant minuit, la commission de NAËLLYS EXPRESS. Les livraisons facturées leur sont réglées sur leur compte Wave. Tout est calculé dans l’application.' },
+      { q: 'Comment devenir livreur Naëllys Express ?', r: 'Envoyez votre candidature depuis la page Devenir livreur. Il faut être majeur, avoir un permis de conduire valide et, pour un indépendant, sa propre moto avec ses papiers en règle.' },
+      { q: 'Comment sont payés les livreurs indépendants ?', r: 'Ils encaissent eux-mêmes le prix des livraisons payées à la remise. Pendant les 2 premiers mois d’essai, sans crédit à acheter, ils reversent la commission le jour même, avant minuit. Ensuite, ils rechargent des crédits : la commission y est prise après chaque livraison, et ils gardent tout l’argent encaissé pour la course. Les livraisons facturées leur sont réglées sur leur compte Wave. Tout est calculé dans l’application.' },
       { q: 'Quand les partenaires reçoivent-ils leur part ?', r: 'Le jour même pour une commande passée avant 12 h et livrée ce jour-là ; sinon le lendemain de la livraison, sur leur compte Wave.' },
     ],
   },

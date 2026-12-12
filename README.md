@@ -1,6 +1,6 @@
-# NAËLLYS EXPRESS — site vitrine
+# Naëllys Express — site vitrine
 
-Site public de NAËLLYS EXPRESS SARL (livraison à moto, Abidjan) : `https://naellys-express.com`.
+Site public de Naëllys Express SARL (livraison à moto, Abidjan) : `https://naellys-express.com`.
 
 - **Astro 5**, pages statiques, transitions entre pages (`ClientRouter`), polices Sora et Inter embarquées.
 - Charte graphique identique à l'application et au back-office (`src/styles/global.css`).

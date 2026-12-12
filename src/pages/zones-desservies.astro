@@ -9,22 +9,22 @@ import { SOCIETE } from '../data/site';
 
 const liste = {
   '@type': 'ItemList',
-  name: 'Communes desservies par NAËLLYS EXPRESS',
+  name: 'Communes desservies par Naëllys Express',
   itemListElement: ZONES.map((z, i) => ({ '@type': 'ListItem', position: i + 1, name: `Livraison ${z.a}`, url: `https://naellys-express.com/livraison/${z.slug}/` })),
 };
 ---
 
 <Base
   titre="Zones desservies"
-  titreSeo="Zones de livraison : District d’Abidjan, Grand Abidjan — NAËLLYS EXPRESS"
+  titreSeo="Zones de livraison : District d’Abidjan, Grand Abidjan — Naëllys Express"
   fil={[{ nom: 'Zones desservies', url: '/zones-desservies/' }]}
   jsonLd={[liste]}
-  description="NAËLLYS EXPRESS livre à moto dans 11 communes du District d'Abidjan : Abobo, Adjamé, Attécoubé, Bingerville, Cocody, Koumassi, Marcory, Plateau, Port-Bouët, Treichville et Yopougon."
+  description="Naëllys Express livre à moto dans 11 communes du District d'Abidjan : Abobo, Adjamé, Attécoubé, Bingerville, Cocody, Koumassi, Marcory, Plateau, Port-Bouët, Treichville et Yopougon."
 >
   <EntetePage
     surtitre="Livraison dans le District d’Abidjan"
     titre="11 communes,<br /><span class='accent'>un seul réflexe.</span>"
-    chapeau="Entreprise de livraison basée à Yopougon, NAËLLYS EXPRESS livre à moto dans tout le District autonome d’Abidjan, du matin au soir."
+    chapeau="Entreprise de livraison basée à Yopougon, Naëllys Express livre à moto dans tout le District autonome d’Abidjan, du matin au soir."
   />
 
   <section class="section">
@@ -58,7 +58,7 @@ const liste = {
         <p class="surtitre" data-reveal>Reste de la Côte d’Ivoire</p>
         <h2 data-reveal style="--delai:60ms">Vous êtes hors d’Abidjan ?</h2>
         <p class="chapeau" data-reveal style="--delai:120ms">
-          Pour l’instant, NAËLLYS EXPRESS livre uniquement dans le District d’Abidjan. Une entreprise ou une boutique en ligne
+          Pour l’instant, Naëllys Express livre uniquement dans le District d’Abidjan. Une entreprise ou une boutique en ligne
           d’une autre ville peut toutefois nous confier ses livraisons à Abidjan. Écrivez-nous pour en parler.
         </p>
         <a class="bouton" href="/contact/" data-reveal style="--delai:180ms">Nous contacter <span class="fleche" aria-hidden="true">→</span></a>

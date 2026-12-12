@@ -3,10 +3,10 @@ import Base from '../layouts/Base.astro';
 import EntetePage from '../components/EntetePage.astro';
 import Icone from '../components/Icone.astro';
 import Telechargement from '../components/Telechargement.astro';
-import { OFFRES_PARTICULIERS } from '../data/site';
+import { PRIX_PARTICULIERS } from '../data/site';
 ---
 
-<Base titre="Particuliers" titreSeo="Envoyer un colis à Abidjan : coursier à moto pour particuliers — NAËLLYS EXPRESS" fil={[{ nom: 'Particuliers', url: '/particuliers/' }]} description="Envoyez un colis partout dans Abidjan à moto : 2 000 FCFA la course avec l'offre B2C, coursier vérifié, suivi en direct et remise sécurisée par code.">
+<Base titre="Particuliers" titreSeo="Envoyer un colis à Abidjan : coursier à moto pour particuliers — Naëllys Express" fil={[{ nom: 'Particuliers', url: '/particuliers/' }]} description="Envoyez un colis partout dans Abidjan à moto : à partir de 1 500 FCFA la course, coursier vérifié, suivi en direct et remise sécurisée par code.">
   <EntetePage surtitre="Livraison de colis à Abidjan pour les particuliers" titre="Un colis à envoyer ?<br />On s’en charge." chapeau="Un document, un cadeau, un repas, un achat en ligne : un coursier vérifié le récupère et le remet en main propre, partout dans Abidjan.">
     <div class="boutons-entete" data-reveal style="--delai:240ms">
       <a class="bouton" href="/contact/" data-aimant>Envoyer un colis <span class="fleche" aria-hidden="true">→</span></a>
@@ -32,12 +32,11 @@ import { OFFRES_PARTICULIERS } from '../data/site';
 
   <section class="section" style="padding-top:0">
     <div class="conteneur">
-      <p class="surtitre" data-reveal>Nos offres</p>
+      <p class="surtitre" data-reveal>Nos prix</p>
       <h2 data-reveal style="--delai:60ms">Sans abonnement, sans surprise.</h2>
       <div class="grille deux" style="margin-top:40px">
-        {OFFRES_PARTICULIERS.map((o, i) => (
+        {PRIX_PARTICULIERS.map((o, i) => (
           <article class={`carte offre ${o.vedette ? 'vedette' : ''}`} data-reveal data-incliner style={`--delai:${i * 120}ms`}>
-            {o.vedette && <span class="etiquette">Le plus choisi</span>}
             <h3>{o.nom}</h3>
             <p class="prix">{o.prix}</p>
             <p class="unite">{o.unite}</p>
@@ -47,7 +46,7 @@ import { OFFRES_PARTICULIERS } from '../data/site';
           </article>
         ))}
       </div>
-      <p class="chapeau" data-reveal style="margin-top:24px">Sans offre, le tarif dépend de la commune de livraison, de 1 500 à 2 500 FCFA : <a href="/tarifs/">voir le détail par commune</a>.</p>
+      <p class="chapeau" data-reveal style="margin-top:24px">Le prix total s’affiche dans l’application avant votre confirmation : <a href="/tarifs/">voir le détail par commune</a>.</p>
     </div>
   </section>
 

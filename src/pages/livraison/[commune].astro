@@ -19,7 +19,7 @@ const service = {
   serviceType: 'Livraison de colis à moto',
   provider: { '@id': 'https://naellys-express.com/#entreprise' },
   areaServed: { '@type': 'City', name: `${zone.nom}, Abidjan` },
-  offers: { '@type': 'Offer', price: zone.tarif, priceCurrency: 'XOF', description: `Tarif sans offre pour une livraison ${zone.a}` },
+  offers: { '@type': 'Offer', price: zone.tarif, priceCurrency: 'XOF', description: `Prix de base pour une livraison ${zone.a}` },
 };
 ---
 
@@ -28,7 +28,7 @@ const service = {
   titreSeo={`Livraison de colis ${zone.a} (Abidjan) : coursier à moto — ${SOCIETE.nom}`}
   fil={[{ nom: 'Zones desservies', url: '/zones-desservies/' }, { nom: zone.nom, url }]}
   jsonLd={[service]}
-  description={`Livraison de colis à moto ${zone.a}, Abidjan : ${tarifTexte(zone.tarif)} sans offre, 2 000 FCFA avec l'offre B2C, livraison le jour même, suivi du coursier en direct et remise par code.`}
+  description={`Livraison de colis à moto ${zone.a}, Abidjan : ${tarifTexte(zone.tarif)} la course, livraison le jour même, suivi du coursier en direct et remise par code.`}
 >
   <EntetePage
     surtitre={`Livraison de colis à moto ${zone.a}`}
@@ -42,8 +42,8 @@ const service = {
         <p class="surtitre" data-reveal>Tarif</p>
         <h2 data-reveal style="--delai:60ms">{tarifTexte(zone.tarif)} pour une livraison {zone.a}.</h2>
         <p class="chapeau" data-reveal style="--delai:120ms">
-          C’est le tarif sans offre, selon la commune où le colis est livré. Avec l’offre B2C, la course est à 2 000 FCFA partout
-          dans les communes desservies. Le prix s’affiche dans l’application avant votre confirmation.
+          C’est le prix selon la commune où le colis est livré. Certains trajets entre communes peuvent avoir leur propre prix, et un
+          supplément peut s’ajouter au-delà de 5 km. Le prix total s’affiche dans l’application avant votre confirmation.
         </p>
         <a class="bouton" href="/tarifs/" data-reveal style="--delai:180ms">Tous les tarifs <span class="fleche" aria-hidden="true">→</span></a>
       </div>

@@ -3,7 +3,7 @@
   "type": "module",
   "version": "1.0.0",
   "private": true,
-  "description": "Site vitrine NAËLLYS EXPRESS — livraison de colis à moto à Abidjan",
+  "description": "Site vitrine Naëllys Express — livraison de colis à moto à Abidjan",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
