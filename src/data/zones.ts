@@ -47,6 +47,12 @@ const DETAILS: Record<string, Omit<Zone, 'nom' | 'tarif'>> = {
     quartiers: ['Riviera', 'Angré', 'Deux-Plateaux', 'Danga', 'Blockhauss', 'Palmeraie', 'Saint-Jean'],
     texte: 'Des bureaux des Deux-Plateaux aux résidences de la Riviera et d’Angré, Cocody est l’une de nos communes les plus actives : documents, achats en ligne, repas, cadeaux, livrés à moto en toute sécurité.',
   },
+  'Grand-Bassam': {
+    slug: 'grand-bassam',
+    a: 'à Grand-Bassam',
+    quartiers: ['Quartier France', 'Moossou', 'Azuretti'],
+    texte: 'Première capitale de la Côte d’Ivoire, entre lagune et océan, Grand-Bassam est reliée à Abidjan par nos coursiers à moto. Envoyez un colis depuis Port-Bouët, Marcory, Koumassi ou toute autre commune desservie.',
+  },
   Koumassi: {
     slug: 'koumassi',
     a: 'à Koumassi',
@@ -88,7 +94,7 @@ const DETAILS: Record<string, Omit<Zone, 'nom' | 'tarif'>> = {
 export const ZONES: Zone[] = COMMUNES.map((c) => ({ nom: c.nom, tarif: c.tarif, ...DETAILS[c.nom] }));
 
 /** Communes et villes proches où Naëllys Express ne livre pas encore. */
-export const ZONES_NON_DESSERVIES = ['Anyama', 'Songon', 'Grand-Bassam', 'Bonoua', 'Dabou', 'Jacqueville', 'Alépé'];
+export const ZONES_NON_DESSERVIES = ['Anyama', 'Songon', 'Bonoua', 'Dabou', 'Jacqueville', 'Alépé'];
 
 export function tarifTexte(tarif: number): string {
   return `${tarif.toLocaleString('fr-FR').replace(/ | /g, ' ')} FCFA`;

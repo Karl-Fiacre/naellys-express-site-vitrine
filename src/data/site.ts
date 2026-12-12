@@ -53,6 +53,7 @@ export const COMMUNES = [
   { nom: 'Abobo', tarif: 2000 },
   { nom: 'Port-Bouët', tarif: 2500 },
   { nom: 'Bingerville', tarif: 2500 },
+  { nom: 'Grand-Bassam', tarif: 3500 },
 ];
 
 // Particuliers (12/12/2026) : plus d'offre B2C ni Découverte. Prix de la commune de livraison ;
@@ -63,7 +64,7 @@ export const PRIX_PARTICULIERS = [
     nom: 'Prix de la commune',
     prix: '1 500',
     unite: 'FCFA la course, au départ',
-    resume: 'De 1 500 à 2 500 FCFA selon la commune de livraison. Certains trajets entre communes peuvent avoir leur propre prix.',
+    resume: 'De 1 500 à 3 500 FCFA selon la commune de livraison. Certains trajets entre communes peuvent avoir leur propre prix.',
     atouts: ['Sans abonnement ni engagement', 'Prix affiché avant de confirmer', 'Ticket PDF de chaque commande'],
     vedette: true,
   },
@@ -117,7 +118,7 @@ export const FAQ = [
   {
     theme: 'Commander',
     questions: [
-      { q: 'Quelles communes sont desservies ?', r: 'Yopougon, Attécoubé, Adjamé, Plateau, Treichville, Koumassi, Marcory, Cocody, Abobo, Port-Bouët et Bingerville. La liste à jour est proposée au moment de la commande dans l’application.' },
+      { q: 'Quelles communes sont desservies ?', r: 'Yopougon, Attécoubé, Adjamé, Plateau, Treichville, Koumassi, Marcory, Cocody, Abobo, Port-Bouët, Bingerville et Grand-Bassam. La liste à jour est proposée au moment de la commande dans l’application.' },
       { q: 'Peut-on être livré le jour même ?', r: 'Oui. Avant 11 h, les trois créneaux (matin, après-midi, soir) sont proposés ; de 11 h à 16 h, l’après-midi et le soir ; de 16 h à 19 h, le soir. Après 19 h, la livraison se fait à partir du lendemain.' },
       { q: 'Le colis peut-il être récupéré chez quelqu’un d’autre ?', r: 'Oui : indiquez l’expéditeur (nom et téléphone) au moment de la commande. Vous pouvez aussi faire livrer une autre personne.' },
       { q: 'Quels colis sont interdits ?', r: 'Armes, produits dangereux et tout objet illicite. L’application signale un colis de la liste des colis interdits, et le coursier peut refuser un colis non conforme.' },
@@ -136,7 +137,7 @@ export const FAQ = [
   {
     theme: 'Paiement et offres',
     questions: [
-      { q: 'Combien coûte une livraison ?', r: 'Le prix dépend de la commune de livraison, de 1 500 à 2 500 FCFA. Certains trajets entre communes peuvent avoir leur propre prix, et un supplément de 500 FCFA par tranche de 5 km peut s’ajouter au-delà de 5 km. Le prix total s’affiche toujours dans l’application avant votre confirmation.' },
+      { q: 'Combien coûte une livraison ?', r: 'Le prix dépend de la commune de livraison, de 1 500 à 3 500 FCFA. Certains trajets entre communes peuvent avoir leur propre prix, et un supplément de 500 FCFA par tranche de 5 km peut s’ajouter au-delà de 5 km. Le prix total s’affiche toujours dans l’application avant votre confirmation.' },
       { q: 'Pourquoi placer les deux points sur la carte ?', r: 'Pour guider le coursier au bon endroit et calculer la distance, donc le prix exact, avant que vous confirmiez.' },
       { q: 'Comment payer ?', r: 'Une livraison à la course se règle au coursier au moment de la remise, au prix affiché dans l’application. Les abonnements entreprise et les partenaires sont facturés selon leur contrat.' },
       { q: 'Peut-on commander le soir ou le dimanche ?', r: 'Oui. De 17 h 30 à 9 h 30, dimanche compris, votre commande est attribuée automatiquement à un coursier disponible.' },

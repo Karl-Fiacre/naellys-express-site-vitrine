@@ -39,7 +39,7 @@ const entreprise = {
   image: `${SITE}/images/coursier.jpg`,
   telephone: SOCIETE.telephoneE164,
   email: SOCIETE.email,
-  priceRange: '1 500 – 2 500 FCFA',
+  priceRange: '1 500 – 3 500 FCFA',
   currenciesAccepted: 'XOF',
   address: {
     '@type': 'PostalAddress',
@@ -50,7 +50,7 @@ const entreprise = {
   },
   areaServed: [
     { '@type': 'AdministrativeArea', name: 'District autonome d’Abidjan' },
-    ...COMMUNES.map((c) => ({ '@type': 'City', name: `${c.nom}, Abidjan` })),
+    ...COMMUNES.map((c) => ({ '@type': 'City', name: c.nom === 'Grand-Bassam' ? c.nom : `${c.nom}, Abidjan` })),
   ],
   knowsAbout: ['Livraison de colis', 'Coursier à moto', 'Livraison express', 'Livraison e-commerce'],
   sameAs: [`https://wa.me/${SOCIETE.whatsapp}`],

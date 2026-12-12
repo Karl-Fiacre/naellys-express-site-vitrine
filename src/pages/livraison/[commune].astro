@@ -11,6 +11,8 @@ export function getStaticPaths() {
 }
 
 const { zone } = Astro.props as { zone: Zone };
+// Grand-Bassam est hors du District d'Abidjan.
+const ville = zone.slug === 'grand-bassam' ? '' : ', Abidjan';
 const url = `/livraison/${zone.slug}/`;
 const voisines = ZONES.filter((z) => z.slug !== zone.slug);
 const service = {
@@ -18,17 +20,17 @@ const service = {
   name: `Livraison de colis à moto ${zone.a}`,
   serviceType: 'Livraison de colis à moto',
   provider: { '@id': 'https://naellys-express.com/#entreprise' },
-  areaServed: { '@type': 'City', name: `${zone.nom}, Abidjan` },
+  areaServed: { '@type': 'City', name: `${zone.nom}${ville}` },
   offers: { '@type': 'Offer', price: zone.tarif, priceCurrency: 'XOF', description: `Prix de base pour une livraison ${zone.a}` },
 };
 ---
 
 <Base
   titre={`Livraison ${zone.a}`}
-  titreSeo={`Livraison de colis ${zone.a} (Abidjan) : coursier à moto — ${SOCIETE.nom}`}
+  titreSeo={`Livraison de colis ${zone.a}${ville && ' (Abidjan)'} : coursier à moto — ${SOCIETE.nom}`}
   fil={[{ nom: 'Zones desservies', url: '/zones-desservies/' }, { nom: zone.nom, url }]}
   jsonLd={[service]}
-  description={`Livraison de colis à moto ${zone.a}, Abidjan : ${tarifTexte(zone.tarif)} la course, livraison le jour même, suivi du coursier en direct et remise par code.`}
+  description={`Livraison de colis à moto ${zone.a}${ville} : ${tarifTexte(zone.tarif)} la course, livraison le jour même, suivi du coursier en direct et remise par code.`}
 >
   <EntetePage
     surtitre={`Livraison de colis à moto ${zone.a}`}
@@ -75,7 +77,7 @@ const service = {
     <div class="conteneur">
       <p class="surtitre" data-reveal>Vers les autres communes</p>
       <h2 data-reveal style="--delai:60ms">Envoyer un colis depuis {zone.nom}.</h2>
-      <p class="chapeau" data-reveal style="--delai:120ms">Nos coursiers relient {zone.nom} à toutes les communes desservies du District d’Abidjan.</p>
+      <p class="chapeau" data-reveal style="--delai:120ms">Nos coursiers relient {zone.nom} à toutes les communes desservies.</p>
       <ul class="voisines" data-reveal style="--delai:180ms">
         {voisines.map((v) => <li><a href={`/livraison/${v.slug}/`}>Livraison {v.a}</a></li>)}
       </ul>

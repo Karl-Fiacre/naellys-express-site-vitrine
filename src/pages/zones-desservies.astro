@@ -19,17 +19,17 @@ const liste = {
   titreSeo="Zones de livraison : District d’Abidjan, Grand Abidjan — Naëllys Express"
   fil={[{ nom: 'Zones desservies', url: '/zones-desservies/' }]}
   jsonLd={[liste]}
-  description="Naëllys Express livre à moto dans 11 communes du District d'Abidjan : Abobo, Adjamé, Attécoubé, Bingerville, Cocody, Koumassi, Marcory, Plateau, Port-Bouët, Treichville et Yopougon."
+  description="Naëllys Express livre à moto dans 12 communes, à Abidjan et Grand-Bassam : Abobo, Adjamé, Attécoubé, Bingerville, Cocody, Grand-Bassam, Koumassi, Marcory, Plateau, Port-Bouët, Treichville et Yopougon."
 >
   <EntetePage
-    surtitre="Livraison dans le District d’Abidjan"
-    titre="11 communes,<br /><span class='accent'>un seul réflexe.</span>"
-    chapeau="Entreprise de livraison basée à Yopougon, Naëllys Express livre à moto dans tout le District autonome d’Abidjan, du matin au soir."
+    surtitre="Livraison à Abidjan et Grand-Bassam"
+    titre="12 communes,<br /><span class='accent'>un seul réflexe.</span>"
+    chapeau="Entreprise de livraison basée à Yopougon, Naëllys Express livre à moto dans le District autonome d’Abidjan et à Grand-Bassam, du matin au soir."
   />
 
   <section class="section">
     <div class="conteneur">
-      <p class="surtitre" data-reveal>District autonome d’Abidjan</p>
+      <p class="surtitre" data-reveal>District d’Abidjan et Grand-Bassam</p>
       <h2 data-reveal style="--delai:60ms">Les communes où nous livrons.</h2>
       <div class="grille quatre zones" style="margin-top:36px">
         {ZONES.map((z, i) => (
@@ -48,17 +48,17 @@ const liste = {
     <div class="conteneur deux-colonnes" style="align-items:start">
       <div>
         <p class="surtitre" data-reveal>Grand Abidjan</p>
-        <h2 data-reveal style="--delai:60ms">Autour d’Abidjan : pas encore.</h2>
+        <h2 data-reveal style="--delai:60ms">Ailleurs autour d’Abidjan : pas encore.</h2>
         <p class="chapeau" data-reveal style="--delai:120ms">
-          Nous ne livrons pas encore dans les communes et villes voisines du Grand Abidjan :
+          Nous ne livrons pas encore dans les autres communes et villes du Grand Abidjan :
           {ZONES_NON_DESSERVIES.join(', ')}. Les commandes vers ces zones ne sont pas encore possibles.
         </p>
       </div>
       <div>
         <p class="surtitre" data-reveal>Reste de la Côte d’Ivoire</p>
-        <h2 data-reveal style="--delai:60ms">Vous êtes hors d’Abidjan ?</h2>
+        <h2 data-reveal style="--delai:60ms">Vous êtes plus loin ?</h2>
         <p class="chapeau" data-reveal style="--delai:120ms">
-          Pour l’instant, Naëllys Express livre uniquement dans le District d’Abidjan. Une entreprise ou une boutique en ligne
+          Pour l’instant, Naëllys Express livre uniquement dans le District d’Abidjan et à Grand-Bassam. Une entreprise ou une boutique en ligne
           d’une autre ville peut toutefois nous confier ses livraisons à Abidjan. Écrivez-nous pour en parler.
         </p>
         <a class="bouton" href="/contact/" data-reveal style="--delai:180ms">Nous contacter <span class="fleche" aria-hidden="true">→</span></a>
