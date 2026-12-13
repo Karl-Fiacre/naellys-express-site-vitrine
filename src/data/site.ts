@@ -58,7 +58,7 @@ export const COMMUNES = [
 
 // Particuliers (12/12/2026) : plus d'offre B2C ni Découverte. Prix de la commune de livraison ;
 // le Super Admin peut fixer un prix entre groupes de communes (lots), et un supplément de distance
-// s'ajoute au-delà de 5 km dans un même lot. Réglages : back-office, page Tarifs.
+// s'ajoute au-delà de 8 km pour toutes les courses ; remise de 300 FCFA dans un même lot (13/12/2026). Réglages : back-office, page Tarifs.
 export const PRIX_PARTICULIERS = [
   {
     nom: 'Prix de la commune',
@@ -72,7 +72,7 @@ export const PRIX_PARTICULIERS = [
     nom: 'Longues distances',
     prix: '+ 500',
     unite: 'FCFA par tranche de 5 km',
-    resume: 'Au-delà de 5 km entre la collecte et la livraison, un supplément peut s’ajouter quand les deux lieux sont dans la même zone.',
+    resume: 'Au-delà de 8 km entre la collecte et la livraison, un supplément s’ajoute. Petite remise quand les deux lieux sont proches, dans la même zone.',
     atouts: ['Distance calculée entre vos deux points', 'Compris dans le prix affiché', 'Rien à payer en plus à la remise'],
     vedette: false,
   },
@@ -137,7 +137,7 @@ export const FAQ = [
   {
     theme: 'Paiement et offres',
     questions: [
-      { q: 'Combien coûte une livraison ?', r: 'Le prix dépend de la commune de livraison, de 1 500 à 3 500 FCFA. Certains trajets entre communes peuvent avoir leur propre prix, et un supplément de 500 FCFA par tranche de 5 km peut s’ajouter au-delà de 5 km. Le prix total s’affiche toujours dans l’application avant votre confirmation.' },
+      { q: 'Combien coûte une livraison ?', r: 'Le prix dépend de la commune de livraison, de 1 500 à 3 500 FCFA. Certains trajets entre communes peuvent avoir leur propre prix, un supplément de 500 FCFA par tranche de 5 km s’ajoute au-delà de 8 km, et une remise s’applique quand la collecte et la livraison sont dans la même zone. Le prix total s’affiche toujours dans l’application avant votre confirmation.' },
       { q: 'Pourquoi placer les deux points sur la carte ?', r: 'Pour guider le coursier au bon endroit et calculer la distance, donc le prix exact, avant que vous confirmiez.' },
       { q: 'Comment payer ?', r: 'Une livraison à la course se règle au coursier au moment de la remise, au prix affiché dans l’application. Les abonnements entreprise et les partenaires sont facturés selon leur contrat.' },
       { q: 'Peut-on commander le soir ou le dimanche ?', r: 'Oui. De 17 h 30 à 9 h 30, dimanche compris, votre commande est attribuée automatiquement à un coursier disponible.' },
