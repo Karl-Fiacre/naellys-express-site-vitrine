@@ -35,7 +35,7 @@ const fcfa = (n: number) => `${n.toLocaleString('fr-FR').replace(/ /g, ' ')} F
       <div data-reveal="droite">
         <table class="tableau">
           <thead><tr><th scope="col">Commune de livraison</th><th scope="col">Tarif</th></tr></thead>
-          <tbody>{COMMUNES.map((c) => <tr><td>{c.nom}</td><td class="montant">{fcfa(c.tarif)}</td></tr>)}</tbody>
+          <tbody data-communes-tableau>{COMMUNES.map((c) => <tr><td>{c.nom}</td><td class="montant">{fcfa(c.tarif)}</td></tr>)}</tbody>
         </table>
       </div>
     </div>
@@ -59,6 +59,11 @@ const fcfa = (n: number) => `${n.toLocaleString('fr-FR').replace(/ /g, ' ')} F
     </div>
   </section>
 </Base>
+
+<script>
+  import { communesEnDirect } from '../scripts/communes';
+  void communesEnDirect();
+</script>
 
 <style>
   .resume small { font-weight: 700; color: var(--orange); letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.75rem; }

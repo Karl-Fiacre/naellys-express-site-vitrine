@@ -31,12 +31,12 @@ const liste = {
     <div class="conteneur">
       <p class="surtitre" data-reveal>District d’Abidjan et Grand-Bassam</p>
       <h2 data-reveal style="--delai:60ms">Les communes où nous livrons.</h2>
-      <div class="grille quatre zones" style="margin-top:36px">
+      <div class="grille quatre zones" style="margin-top:36px" data-communes-grille>
         {ZONES.map((z, i) => (
-          <a class="carte zone" href={`/livraison/${z.slug}/`} data-reveal style={`--delai:${(i % 4) * 70}ms`}>
+          <a class="carte zone" href={`/livraison/${z.slug}/`} data-commune={z.nom} data-reveal style={`--delai:${(i % 4) * 70}ms`}>
             <h3>{z.nom}</h3>
             <p>{z.quartiers.slice(0, 3).join(', ')}…</p>
-            <span class="prix">{tarifTexte(z.tarif)}</span>
+            <span class="prix" data-commune-prix>{tarifTexte(z.tarif)}</span>
           </a>
         ))}
       </div>
@@ -77,6 +77,11 @@ const liste = {
     </div>
   </section>
 </Base>
+
+<script>
+  import { communesEnDirect } from '../scripts/communes';
+  void communesEnDirect();
+</script>
 
 <style>
   .zone { display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: transform 0.35s var(--courbe); }
